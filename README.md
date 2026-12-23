@@ -4,9 +4,9 @@ A career site for George Mason University students. They can find career events,
 
 This is one of eight subsystems in MasonCareerLaunch, built by my team for CS 321 (Fall 2026).
 
-[![Watch the demo video](demo-preview.jpg)](demo.mp4)
+https://github.com/user-attachments/assets/38263253-20e6-4af9-83c5-4e3fe79a2768
 
-**[Watch the demo video](demo.mp4)** (1 min 23 sec, captions, no sound). It was filmed on a local demo: the real website and database design, with a stand-in API server.
+*Demo video: 1 min 23 sec, with captions and no sound. Filmed on a local demo with the real website and database design, and a stand-in API server.*
 
 **Code:** this page is a summary. The full code is in the team repo: https://github.com/gmu-cs321-fall2026/Events_and_Resources
 
